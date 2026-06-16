@@ -1,0 +1,2 @@
+# poly2_lasso formula (train domain: pH)
+y = 10.2334*1 - 4.89762*Vcnp + 28.5292*Icnp - 27.152*gm_e + 169.05*Vcnp gm_e - 789.168*Vcnp gm_h + 33.1502*Vcnp c1 + 34.5662*Icnp gm_e - 2.50407*Icnp c1 - 31.1037*Icnp c2 + 250.305*gm_h^2 + 14.4635*gm_h c0 - 330.144*gm_h c1 - 6.63365*c1 c2

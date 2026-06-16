@@ -1,0 +1,19 @@
+# Dependencies to reproduce all manuscript + supplementary results.
+#
+# IMPORTANT — scikit-learn is pinned to 1.8.x. The poly2_lasso / poly2_elastic
+# baselines (Tables S1–S3) and the ORF2 "extreme c2 coefficient > 1e6" result are
+# sensitive to LassoCV/ElasticNetCV's coordinate-descent path, which changed in
+# scikit-learn 1.9. Version 1.8.x reproduces the published numbers exactly and
+# installs cleanly on Python 3.11–3.14. The core results (poly2_stable formulas,
+# Fig. 2, Table II, S17, S18) are identical across recent versions.
+#
+# Tested known-good stack: Python 3.14, the exact versions below.
+numpy==2.4.1
+pandas==3.0.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# Optional: only needed to re-run the residual symbolic-regression scripts
+# (results/*/scripts/physics_sr.py; Supplementary S5, Tables S10-S11).
+# gplearn>=0.4.2

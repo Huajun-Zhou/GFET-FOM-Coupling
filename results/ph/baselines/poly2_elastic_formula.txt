@@ -1,0 +1,2 @@
+# poly2_elastic formula (train domain: pH)
+y = 9.30356*1 - 17.8378*Vcnp + 25.3688*Icnp + 1.28261*gm_e + 52.8816*Vcnp^2 + 312.853*Vcnp gm_e - 991.264*Vcnp gm_h + 71.6976*Vcnp c1 - 171.762*Icnp gm_e - 0.97142*Icnp c1 - 14.2153*Icnp c2 + 335.063*gm_h^2 - 28.8437*gm_h c0 - 446.208*gm_h c1 + 24.0622*gm_h c2 - 7.56933*c1 c2

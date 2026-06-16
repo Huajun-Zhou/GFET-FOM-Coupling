@@ -1,0 +1,2 @@
+# Poly2 stable formula (train domain: log10_concentration)
+y = 0.739261*1 - 3.70454*Vcnp - 3.27037*Icnp - 2.90149*gm_e + 8.24007*c0 + 15.1421*c1 - 2.58098*Vcnp^2 + 3.27275*Vcnp Icnp - 8.74706*Vcnp gm_e + 1.44427*Vcnp gm_h + 11.2859*Vcnp c0 - 4.34503*Vcnp c2 - 0.536056*Icnp gm_e + 1.10599*Icnp gm_h - 8.75246*Icnp c2 + 0.626235*gm_e^2 + 1.14303*gm_e gm_h + 12.9877*gm_e c1 - 3.70287*gm_e c2 - 1.23104*gm_h^2 + 6.44007*gm_h c2 - 12.8934*c0 c1 + 3.59219*c0 c2 - 1.92008*c1^2 - 10.3558*c1 c2 + 1.75612*c2^2

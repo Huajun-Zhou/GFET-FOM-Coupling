@@ -1,0 +1,2 @@
+# poly2_lasso formula (train domain: log10(1+concentration_nM))
+y = - 29.5337*1 - 0.994156*Vcnp + 0.642688*Icnp - 4.48464*gm_e + 74.019*gm_h - 451.152*c1 - 0.00366331*Vcnp^2 + 0.176785*Vcnp Icnp - 7.83551*Vcnp gm_e - 0.1611*Vcnp c0 - 2.17109*Icnp^2 + 4.53235*Icnp c0 - 31.5815*Icnp c1 + 465.503*gm_e^2 - 3823.55*gm_e c1 - 36.9999*gm_h^2 - 656.183*gm_h c1 - 2.3644*c0^2 + 39.7051*c0 c1 + 2277.94*c1^2 - 1.2819e+06*c2^2

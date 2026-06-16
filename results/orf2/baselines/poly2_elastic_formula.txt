@@ -1,0 +1,2 @@
+# poly2_elastic formula (train domain: log10(1+concentration_nM))
+y = - 41.1484*1 - 1.94922*Vcnp + 433394*Icnp + 177.273*gm_e - 74.5854*gm_h - 433393*c0 - 715.711*c1 - 30362.5*c2 - 0.0208987*Vcnp^2 + 0.0248955*Vcnp Icnp - 6.551*Vcnp gm_e - 216711*Vcnp c1 - 0.0416319*Icnp^2 + 0.242907*Icnp c0 + 10.5906*Icnp c1 - 3623.96*gm_e c1 - 448.095*gm_h^2 - 660.015*gm_h c1 - 0.20526*c0^2 + 222.19*c1^2 + 6.61921e+06*c2^2

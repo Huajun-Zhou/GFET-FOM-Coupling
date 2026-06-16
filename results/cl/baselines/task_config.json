@@ -1,0 +1,28 @@
+{
+  "dataset_path": "dataset/Cl_train_data_set.csv",
+  "dataset_md5": "b253642c030c1e85655af3391e5fa6b4",
+  "target_raw": "Log (concentration)",
+  "features": [
+    "Vcnp",
+    "Icnp",
+    "gm_e",
+    "gm_h",
+    "c0",
+    "c1",
+    "c2"
+  ],
+  "task_name": "Cl",
+  "train_domain": "log10_concentration",
+  "physical_domain": "concentration",
+  "unsafe_definition": "y_pred_log > y_true_log + log10(1.05)",
+  "orf2_delta_nm": 10.0,
+  "ph_unsafe_mode": "absolute",
+  "ph_abs_delta": 0.1,
+  "ph_rel_alpha": 1.05,
+  "unsafe_target": 0.1,
+  "cv": {
+    "n_splits": 5,
+    "n_repeats": 5,
+    "random_state": 42
+  }
+}

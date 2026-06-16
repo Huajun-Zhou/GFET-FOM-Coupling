@@ -1,0 +1,28 @@
+{
+  "dataset_path": "dataset/ORF2_train_data_set.csv",
+  "dataset_md5": "aa7e18eac9d4191ca138f8cb8201d494",
+  "target_raw": "Concentracion [nM]",
+  "features": [
+    "Vcnp",
+    "Icnp",
+    "gm_e",
+    "gm_h",
+    "c0",
+    "c1",
+    "c2"
+  ],
+  "task_name": "ORF2",
+  "train_domain": "log10(1+concentration_nM)",
+  "physical_domain": "concentration_nM",
+  "unsafe_definition": "y_pred > max(1.05*y_true, y_true+10.0)",
+  "orf2_delta_nm": 10.0,
+  "ph_unsafe_mode": "absolute",
+  "ph_abs_delta": 0.1,
+  "ph_rel_alpha": 1.05,
+  "unsafe_target": 0.1,
+  "cv": {
+    "n_splits": 5,
+    "n_repeats": 5,
+    "random_state": 42
+  }
+}

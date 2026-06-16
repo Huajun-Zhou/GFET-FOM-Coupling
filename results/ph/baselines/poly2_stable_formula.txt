@@ -1,0 +1,2 @@
+# Poly2 stable formula (train domain: pH)
+y = 10.0106*1 + 13.4004*Icnp - 26.0136*gm_e + 3.26228*gm_h + 8.33984*c0 - 39.0461*c1 + 1.49196*c2 - 3.05064*Vcnp gm_e - 22.4243*Vcnp gm_h - 5.36243*Vcnp c0 + 10.1212*Vcnp c1 + 19.523*Vcnp c2 - 2.85533*Icnp gm_e + 1.9351*Icnp gm_h - 4.37067*Icnp c1 - 9.77509*Icnp c2 - 4.14097*gm_e^2 + 3.13977*gm_e gm_h - 1.97914*gm_e c0 + 13.8515*gm_e c1 - 10.9306*gm_e c2 + 16.5286*gm_h^2 + 5.86779*gm_h c0 + 25.278*gm_h c1 - 20.922*gm_h c2 + 3.27439*c0 c1 - 13.0017*c0 c2 - 12.9065*c1^2 + 33.2091*c1 c2

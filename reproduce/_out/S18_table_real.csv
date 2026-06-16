@@ -1,0 +1,4 @@
+task,n_retained,retained_min,retained_median,n_discarded,discarded_max,discarded_median
+pH,29,0.81,1.0,7,0.809,0.674
+Cl,26,0.784,0.984,10,0.748,0.599
+ORF2,35,0.828,1.0,1,0.733,0.733
